@@ -1,0 +1,1 @@
+import{J as i}from"./jszip.min-UX6Ol9Iw.js";async function t(r){const o=new i;for(const n of r){let e=n.content;e instanceof Blob&&(e=await e.arrayBuffer()),n.compress?o.file(n.name,e,{compression:"DEFLATE"}):o.file(n.name,e)}return o.generateAsync({type:"arraybuffer",compression:"STORE"})}export{t as z};
